@@ -1,0 +1,4 @@
+PR #2 — commit бүрийн «build» check-ийн дүн
+30b29c9  feat: percent (deliberately bad)                   build: failure
+1d9cd84  style: fix percentOf naming, braces and spacing    build: failure
+d34b4e1  test: percentOf tests incl. b == 0 branch          build: success
