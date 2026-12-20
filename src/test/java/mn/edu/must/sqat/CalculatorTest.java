@@ -75,8 +75,15 @@ class CalculatorTest {
     }
 
     @Test
-    @DisplayName("divide: 0-д хуваахад IllegalArgumentException")
+    @DisplayName("divide: 0-ийг тоонд хуваахад 0")
+    void divideZeroDividend() {
+        assertEquals(0, calc.divide(0, 5));
+    }
+
+    @Test
+    @DisplayName("divide: 0-д хуваахад IllegalArgumentException, мессежтэй")
     void divideByZeroThrows() {
-        assertThrows(IllegalArgumentException.class, () -> calc.divide(5, 0));
+        IllegalArgumentException ex = assertThrows(IllegalArgumentException.class, () -> calc.divide(5, 0));
+        assertEquals("0-д хуваах боломжгүй", ex.getMessage());
     }
 }

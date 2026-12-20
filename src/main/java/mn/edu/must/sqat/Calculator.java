@@ -26,6 +26,9 @@ public final class Calculator {
     /**
      * Бүхэл тоон хуваалт.
      *
+     * <p>Java-гийн {@code int} хуваалт тул бутархай хэсэг 0 руу таслагдана
+     * (floor биш): {@code divide(7, 2) == 3}, {@code divide(-7, 2) == -3}.</p>
+     *
      * @throws IllegalArgumentException b == 0 үед
      */
     public int divide(int a, int b) {
